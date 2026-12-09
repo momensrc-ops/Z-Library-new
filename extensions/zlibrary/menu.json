@@ -1,0 +1,115 @@
+{
+  "items": [
+    {
+      "name": "Z-Library",
+      "priority": 0,
+      "items": [
+        {
+          "name": "Launch Z-Library",
+          "priority": 1,
+          "action": "./bin/kual_launch.sh home"
+        },
+        {
+          "name": "Search",
+          "priority": 2,
+          "action": "./bin/kual_launch.sh search"
+        },
+        {
+          "name": "Recommended",
+          "priority": 3,
+          "action": "./bin/kual_launch.sh recommended"
+        },
+        {
+          "name": "Most popular",
+          "priority": 4,
+          "action": "./bin/kual_launch.sh popular"
+        },
+        {
+          "name": "My books (favorites, downloaded, booklists)",
+          "priority": 5,
+          "action": "./bin/kual_launch.sh mybooks"
+        },
+        {
+          "name": "Downloads",
+          "priority": 6,
+          "action": "./bin/kual_launch.sh downloads"
+        },
+        {
+          "name": "Settings (account, server, downloads...)",
+          "priority": 7,
+          "action": "./bin/kual_launch.sh settings"
+        },
+        {
+          "name": "Setup and maintenance",
+          "priority": 8,
+          "items": [
+            {
+              "name": "Install Z-Library",
+              "priority": 1,
+              "action": "./bin/kual_install.sh",
+              "exitmenu": false,
+              "status": false,
+              "refresh": true
+            },
+            {
+              "name": "Auto-discover server (background)",
+              "priority": 2,
+              "action": "./bin/kual_op.sh discover",
+              "exitmenu": false,
+              "status": false,
+              "refresh": true
+            },
+            {
+              "name": "Add Home-screen launcher",
+              "priority": 3,
+              "action": "./bin/kual_add_homeapp.sh",
+              "exitmenu": false,
+              "status": false,
+              "refresh": true
+            },
+            {
+              "name": "Remove Home-screen launcher",
+              "priority": 4,
+              "action": "./bin/kual_remove_homeapp.sh",
+              "exitmenu": false,
+              "status": false,
+              "refresh": true
+            },
+            {
+              "name": "Restart daemon",
+              "priority": 5,
+              "action": "./bin/kual_restart.sh",
+              "exitmenu": false,
+              "status": false,
+              "refresh": true
+            },
+            {
+              "name": "Stop Z-Library",
+              "priority": 6,
+              "action": "./bin/kual_stop.sh",
+              "exitmenu": false,
+              "status": false,
+              "refresh": true
+            },
+            {
+              "name": "Uninstall Z-Library",
+              "priority": 7,
+              "action": "./bin/kual_uninstall.sh",
+              "exitmenu": false,
+              "status": false,
+              "refresh": true
+            },
+            {
+              "name": "Status",
+              "priority": 8,
+              "action": "./bin/kual_status.sh",
+              "exitmenu": false,
+              "status": false,
+              "refresh": true
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

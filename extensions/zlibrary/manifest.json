@@ -1,0 +1,16 @@
+{
+  "manifest_version": 2,
+  "id": "zlibrary",
+  "name": "Z-Library",
+  "author": "Z-Library KUAL",
+  "description": "Search, browse and download from Z-Library: favorites, my books, downloads, booklists",
+  "version": [
+    0,
+    1,
+    0
+  ],
+  "dependencies": [],
+  "supported_platforms": [
+    "kindlehf"
+  ]
+}
