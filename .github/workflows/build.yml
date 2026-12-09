@@ -1,0 +1,23 @@
+name: build-zlibrary-kual
+on:
+  push:
+  workflow_dispatch:
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-go@v5
+        with:
+          go-version: '1.22'
+      - name: Vet
+        run: cd source/zlibraryd && go vet ./...
+      - name: Build the ARM daemon
+        run: sh source/build.sh
+      - name: Make the KUAL zip
+        run: |
+          cd extensions && zip -r ../zlibrary-kual.zip zlibrary
+      - uses: actions/upload-artifact@v4
+        with:
+          name: zlibrary-kual
+          path: zlibrary-kual.zip
